@@ -14,7 +14,7 @@ During my PhD in Electrical and Computer Engineering at Carnegie Mellon, I used 
 
 ## Technical Expertise
 
-Cleanroom Nano/Microfabrication, semiconductor process development, integrated photonics, flexible electronics, biomedical devices, and 3D bioprinting.
+Cleanroom nano/microfabrication, semiconductor process development, integrated photonics, flexible electronics, biomedical devices, and 3D bioprinting.
 
 ## What I'm Learning
 
